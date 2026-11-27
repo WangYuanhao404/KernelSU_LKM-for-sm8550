@@ -5,9 +5,6 @@ on:
     branches:
       - main
   workflow_dispatch:
-  schedule:
-    # Every Monday at 03:17 KST (Sunday 18:17 UTC).
-    - cron: "17 18 * * 0"
 
 permissions:
   contents: read
@@ -38,36 +35,6 @@ jobs:
             name: KernelSU-Next
             repository: KernelSU-Next/KernelSU-Next
             ref: 36aa55c521e509449bfe48bae0ab8c397174c1cb
-            module_file: kernelsu.ko
-          - id: xxkernelsu
-            name: xxKernelSU
-            repository: backslashxx/KernelSU
-            ref: db65bfc28ca116af7fc41e83f63c05b95d7d7754
-            module_file: ksu.ko
-          - id: kernelsu-original
-            name: KernelSU
-            repository: tiann/KernelSU
-            ref: 3c1240625655978f319a98398031100b80e9da7c
-            module_file: kernelsu.ko
-          - id: kowsu
-            name: KowSU
-            repository: KOWX712/KernelSU
-            ref: 36adc22d2fe53c8d6bc379a160133d8c562e2401
-            module_file: kernelsu.ko
-          - id: mksu
-            name: MKSU
-            repository: 5ec1cff/KernelSU
-            ref: 6a4cac03f35751b066fcbb08e24fb8198ca354e1
-            module_file: kernelsu.ko
-          - id: sukisu-ultra
-            name: SukiSU Ultra
-            repository: SukiSU-Ultra/SukiSU-Ultra
-            ref: 9fbe8fe8ca90c62c259c5894bf96d02ac31209b9
-            module_file: kernelsu.ko
-          - id: resukisu
-            name: ReSukiSU
-            repository: ReSukiSU/ReSukiSU
-            ref: 3c1882886dbbb54f4aae7ddf205f8ccde32c2a34
             module_file: kernelsu.ko
 
     steps:
